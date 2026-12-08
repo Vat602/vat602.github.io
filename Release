@@ -2,8 +2,9 @@ Origin: Little12 SE 2
 Label: Little12 SE 2
 Suite: stable
 Codename: stable
-Date: Tue, 08 Dec 2026 05:09:44 GMT
+Date: Tue, 08 Dec 2026 12:14:18 GMT
 Architectures: iphoneos-arm64
+Components: main
 Description: Little12 for iPhone SE 2
 SHA256:
  21aaa143b1345b2511614d75b171ecb4d8228825dd0c14bb43811ea06bfe1d4a 1466 Packages
