@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Little12 SE 2 · Repo Sileo</title>
+  <style>
+    :root { color-scheme: light dark; --ink: #202824; --paper: #f5f6f2; --line: #b5beb6; --accent: #245d48; --on-accent: #fff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e1ebe2; --paper: #17221c; --line: #53695b; --accent: #a0e4bc; --on-accent: #102219; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.55 "DM Sans", system-ui, sans-serif; }
+    main { max-width: 38rem; margin: 0 auto; padding: clamp(3rem, 16vh, 10rem) 1.5rem 3rem; }
+    h1 { margin: 0; letter-spacing: -.055em; font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.1; }
+    p { margin: 1.2rem 0; max-width: 35rem; }
+    .actions { margin: 1.7rem 0 2.2rem; }
+    .button { display: inline-block; padding: .7rem 1.1rem; border-radius: .7rem; background: var(--accent); color: var(--on-accent); font-weight: 650; text-decoration: none; }
+    [hidden] { display: none; }
+    .source { border-top: 1px solid var(--line); padding-top: 1rem; }
+    .source p { margin: .25rem 0; }
+    code { font: .92rem/1.5 ui-monospace, monospace; overflow-wrap: anywhere; user-select: all; }
+    :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Little12 SE 2</h1>
+    <p>Dock iPhone, cử chỉ vuốt Home và đa nhiệm kiểu iPhone X cho iPhone SE thế hệ 2 chạy iOS 18.6 với Dopamine rootless.</p>
+    <div class="actions"><a class="button" id="add-source" hidden>Thêm vào Sileo</a></div>
+    <div class="source">
+      <p>Địa chỉ nguồn</p>
+      <code id="source-url">Mở Sileo → Sources → + rồi dán địa chỉ trang này.</code>
+    </div>
+  </main>
+  <script>
+    if (["https:", "http:"].includes(location.protocol)) {
+      const source = new URL("./", location.href).href;
+      document.querySelector("#source-url").textContent = source;
+      const link = document.querySelector("#add-source");
+      link.href = "sileo://source/" + source;
+      link.hidden = false;
+    }
+  </script>
+</body>
+</html>

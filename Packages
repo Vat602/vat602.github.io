@@ -1,0 +1,34 @@
+Package: local.little12.se2
+Version: 1.0.0~beta1
+Architecture: iphoneos-arm64
+Maintainer: Little12 SE 2 fork
+Installed-Size: 100
+Depends: mobilesubstrate, preferenceloader, firmware (>= 18.6), firmware (<< 18.7)
+Conflicts: com.ryannair05.little12, com.ryannair05.little11
+Filename: debs/local.little12.se2_1.0.0~beta1_iphoneos-arm64.deb
+Size: 3796
+MD5sum: cc79697bb2fb54c80bc72efc2fc80b4a
+SHA1: d690dc969f8dc3281b353d2e4ec82afa302a6b4b
+SHA256: 2e93f151e1c3022b04a770458f6ebbb0bb8623ff50c22cdfea7299321d75991c
+Section: Tweaks
+Description: iPhone dock styles and optional Little12 gestures for iPhone SE (2nd generation) on iOS 18.6.
+Author: Ryan Nair (original Little12), Little12 SE 2 contributors
+Name: Little12 SE 2
+
+Package: local.little12.se2
+Version: 1.0.0~beta2
+Architecture: iphoneos-arm64
+Maintainer: Little12 SE 2 fork
+Installed-Size: 100
+Depends: mobilesubstrate, preferenceloader, firmware (>= 18.6), firmware (<< 18.7)
+Conflicts: com.ryannair05.little12, com.ryannair05.little11
+Filename: debs/local.little12.se2_1.0.0~beta2_iphoneos-arm64.deb
+Size: 4166
+MD5sum: 88fb843f836c86e21d1daad9dc335edb
+SHA1: 91d1902c7fd4b8fd7ada3f34eef263521eabff09
+SHA256: 4344769317daa5bc029934af19abfd1cdce512e2c4889b61cb63a7bad49aaf86
+Section: Tweaks
+Description: iPhone dock styles, Home gestures and an optional iPhone X-style app switcher for iPhone SE (2nd generation) on iOS 18.6.
+Author: Ryan Nair (original Little12), Little12 SE 2 contributors
+Name: Little12 SE 2
+
