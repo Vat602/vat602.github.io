@@ -32,3 +32,20 @@ Description: iPhone dock styles, Home gestures and an optional iPhone X-style ap
 Author: Ryan Nair (original Little12), Little12 SE 2 contributors
 Name: Little12 SE 2
 
+Package: local.little12.se2
+Version: 1.0.0~beta3
+Architecture: iphoneos-arm64
+Maintainer: Little12 SE 2 fork
+Installed-Size: 184
+Depends: mobilesubstrate, preferenceloader, uikittools (>= 2.0.0), firmware (>= 18.6), firmware (<< 18.7)
+Conflicts: com.ryannair05.little12, com.ryannair05.little11
+Filename: debs/local.little12.se2_1.0.0~beta3_iphoneos-arm64.deb
+Size: 8050
+MD5sum: 84ac04f90a1c2b6dff13e47cb62c0562
+SHA1: 43037f3196009e1aac7aefbab1f75174d6015af8
+SHA256: 0f6c5ab48da680efcefe55f99207c87efc61b7dff08fb976e9ac7a120e229e37
+Section: Tweaks
+Description: Bản fork sửa lỗi cho iOS 18+. Thiết bị thử nghiệm: iPhone SE 2 chạy iOS 18.6 với Dopamine rootless.
+Author: Ryan Nair (original Little12), Little12 SE 2 contributors
+Name: Little12 Fork (iOS 18+)
+
