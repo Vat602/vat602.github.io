@@ -66,3 +66,20 @@ Description: Bản fork sửa lỗi cho iOS 18+. Thiết bị thử nghiệm: iP
 Author: Ryan Nair (original Little12), Little12 SE 2 contributors
 Name: Little12 Fork (iOS 18+)
 
+Package: local.little12.se2
+Version: 1.0.0~beta5
+Architecture: iphoneos-arm64
+Maintainer: Little12 SE 2 fork
+Installed-Size: 184
+Depends: mobilesubstrate, preferenceloader, uikittools (>= 2.0.0), firmware (>= 18.6), firmware (<< 18.7)
+Conflicts: com.ryannair05.little12, com.ryannair05.little11
+Filename: debs/local.little12.se2_1.0.0~beta5_iphoneos-arm64.deb
+Size: 8586
+MD5sum: 49864b294e5163109a53ca776fd28930
+SHA1: d6d7c4cfe878aa411e4fb82231e29d290a290e4a
+SHA256: a0cd014a3199d6995676ec26271c4e618a3e5f3dc373e42213958ee6b71752f0
+Section: Tweaks
+Description: Bản fork sửa lỗi cho iOS 18+. Thiết bị thử nghiệm: iPhone SE 2 chạy iOS 18.6 với Dopamine rootless.
+Author: Ryan Nair (original Little12), Little12 SE 2 contributors
+Name: Little12 Fork (iOS 18+)
+
