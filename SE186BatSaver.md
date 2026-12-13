@@ -1,6 +1,10 @@
-# SE186BatSaver 1.1.0~beta1
+# SE186BatSaver 1.1.0~beta2
 
 Dành cho iPhone SE thế hệ 2, iOS 18.6.x, Dopamine rootless và PreferenceLoader. Chưa kiểm thử trên máy thật. Chưa có số đo cho thấy máy dùng được lâu hơn. Gói giới hạn phiên bản firmware, không tự kiểm tra model.
+
+## Sửa menu trống ở beta 2
+
+Nếu đang dùng beta 1, đóng hẳn ứng dụng Cài đặt từ trình đa nhiệm. Làm mới nguồn trong Sileo rồi nâng cấp SE186BatSaver lên 1.1.0~beta2 và respring. Mở lại **Tiết kiệm pin SE 2020**. Đầu trang sẽ hiện **SE186BatSaver · Beta 2** với công tắc **Bật tiết kiệm pin**. Bản cập nhật giữ các lựa chọn đã lưu.
 
 ## Cài và gỡ
 
