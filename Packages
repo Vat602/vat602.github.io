@@ -32,6 +32,23 @@ Description: SE 2020 • iOS 18.6 rootless. Lịch ngắt kết nối, đo daemo
 Author: Antigravity
 Name: SE186BatSaver (Beta)
 
+Package: com.antigravity.se186batsaver
+Version: 1.1.0~beta3
+Architecture: iphoneos-arm64
+Maintainer: vat_602
+Installed-Size: 500
+Depends: mobilesubstrate, preferenceloader, firmware (>= 18.6), firmware (<< 18.7)
+Filename: debs/com.antigravity.se186batsaver_1.1.0~beta3_iphoneos-arm64.deb
+Size: 28112
+MD5sum: b824e70c21ae261d0be78fa2a4406184
+SHA1: 89952ab078b4055b9bd6ec55a1b55277ecfadcea
+SHA256: 66554f610b55a9f55b9c1f2d1cbe6b53701b8ab73eb8dd06d10f6697eb95587e
+Section: Tweaks
+Homepage: https://vat602.github.io/
+Description: SE 2020 • iOS 18.6 rootless. Lịch ngắt kết nối, đo daemon và hạ ưu tiên tạm thời. Mặc định tắt. Chưa thử trên máy thật.
+Author: Antigravity
+Name: SE186BatSaver (Beta)
+
 Package: local.little12.se2
 Version: 1.0.0~beta1
 Architecture: iphoneos-arm64

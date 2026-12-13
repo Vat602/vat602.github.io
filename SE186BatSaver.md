@@ -1,10 +1,12 @@
-# SE186BatSaver 1.1.0~beta2
+# SE186BatSaver 1.1.0~beta3
 
 Dành cho iPhone SE thế hệ 2, iOS 18.6.x, Dopamine rootless và PreferenceLoader. Chưa kiểm thử trên máy thật. Chưa có số đo cho thấy máy dùng được lâu hơn. Gói giới hạn phiên bản firmware, không tự kiểm tra model.
 
-## Sửa menu trống ở beta 2
+## Mở menu
 
-Nếu đang dùng beta 1, đóng hẳn ứng dụng Cài đặt từ trình đa nhiệm. Làm mới nguồn trong Sileo rồi nâng cấp SE186BatSaver lên 1.1.0~beta2 và respring. Mở lại **Tiết kiệm pin SE 2020**. Đầu trang sẽ hiện **SE186BatSaver · Beta 2** với công tắc **Bật tiết kiệm pin**. Bản cập nhật giữ các lựa chọn đã lưu.
+Trang chính có công tắc tổng và bốn mục **Kết nối**, **Lịch ngủ**, **Bảo vệ** và **Daemon nền**. Mục **Daemon nền** có 16 công tắc riêng. Nếu đã bật một nhóm ở beta 2, các mục cũ trong nhóm nhận lại lựa chọn đó cho đến khi bạn chỉnh từng mục. Tám mục mới mặc định tắt.
+
+Khi nâng cấp, đóng hẳn ứng dụng Cài đặt, làm mới nguồn trong Sileo, cài beta 3 và respring.
 
 ## Cài và gỡ
 
@@ -31,13 +33,19 @@ Chạy từ terminal trên iPhone bằng root. Hai lệnh này chỉ đọc. L�
 | Mã | Nhóm | Tiến trình đủ điều kiện nếu khớp đường dẫn |
 |---|---|---|
 | 0 | Chỉ quan sát | Các dịch vụ khác đọc được trong LaunchDaemons |
-| 1 | Ảnh và video | mediaanalysisd, mediaanalysisd-service, photoanalysisd |
-| 2 | Tìm kiếm và gợi ý | spotlightknowledged, parsecd, siriinferenced |
-| 4 | Thống kê | ecosystemanalyticsd, memoryanalyticsd |
+| 1 | Ảnh và video | mediaanalysisd, mediaanalysisd-service, photoanalysisd, **photosfaced** |
+| 2 | Tìm kiếm và gợi ý | spotlightknowledged, parsecd, siriinferenced, **com.apple.spotlight.IndexAgent** |
+| 4 | Thống kê | ecosystemanalyticsd, memoryanalyticsd, **wifianalyticsd**, **rtcreportingd** |
+| 8 | Đồng bộ dữ liệu ngữ cảnh | **biomesyncd** |
+| 16 | Chẩn đoán | **signpost_reporter**, **hangreporter**, **diagnosticspushd** |
 
-Chỉ chọn nhóm khi thấy hoạt động lặp lại. Helper thử nâng giá trị nice từ 0–14 lên 15 cho tiến trình đang chạy, lưu mức cũ và đối chiếu PID, đường dẫn, thời điểm khởi chạy khi hoàn tác. Tiến trình khởi động sau lúc quét được bỏ qua. iOS có thể từ chối thay đổi hoặc ưu tiên QoS riêng. Tìm chuỗi `SE186BatSaver` trong nhật ký hệ thống để xem kết quả. Hạ ưu tiên có thể làm tác vụ kéo dài. Đừng suy ra mức tiết kiệm pin từ nice.
+Tên in đậm là mục mới. Đường dẫn khớp với dữ liệu so sánh iOS 18.5 và iOS 18.6 beta 1. Dữ liệu của bản beta xác nhận đường dẫn có trong firmware đối chiếu. Cần kiểm tra trên iPhone SE 2020 bản 22G86 để biết mục nào thực sự tồn tại và hoạt động. [Đối chiếu firmware của blacktop](https://github.com/blacktop/ipsw-diffs/blob/main/iOS/18_5_22F76__vs_18_6_22G5054d/README.md)
 
-`cpu_raw_delta` là chênh lệch tổng hai bộ đếm thời gian CPU của tiến trình. `interrupt_delta` và `idle_delta` là chênh lệch hai bộ đếm đánh thức do hệ thống báo. Chỉ so sánh các mẫu cùng thời lượng trên cùng máy. Phép đo bỏ qua tiến trình đã thoát, thay PID, không có đường dẫn phù hợp hoặc không đọc được. Không quy đổi trực tiếp sang phần trăm pin. Đặt máy ở cùng vị trí, cùng sóng, tắt sạc và giữ các điều kiện khác tương đương. So sánh ít nhất ba cặp đêm xen kẽ bật và tắt riêng một nhóm. Ghi % pin mỗi giờ, nhiệt độ, thông báo bị trễ và hoạt động bù sau khi mở màn hình. Nếu kết quả nhỏ hơn dao động giữa các đêm hoặc tính năng bị ảnh hưởng, để nhóm đó tắt.
+`photosfaced` và IndexAgent có thể ảnh hưởng thời gian phân tích khuôn mặt hoặc cập nhật kết quả tìm kiếm. Hãy giữ `biomesyncd` ở mức mặc định nếu bạn cần đồng bộ dữ liệu ngữ cảnh. Với thống kê và chẩn đoán, chỉ nên thử nếu các mẫu ghi nhận hoạt động lặp lại khi máy nghỉ. Âm thanh, trợ năng, quản lý nguồn, modem và thông báo nằm ngoài danh sách can thiệp.
+
+Chỉ chọn tiến trình khi thấy hoạt động lặp lại. Helper thử nâng giá trị nice từ 0–14 lên 15 cho tiến trình đang chạy, lưu mức cũ và đối chiếu PID, đường dẫn, thời điểm khởi chạy khi hoàn tác. Tiến trình khởi động sau lúc quét được bỏ qua. iOS có thể từ chối thay đổi hoặc ưu tiên QoS riêng. Tìm chuỗi `SE186BatSaver` trong nhật ký hệ thống để xem kết quả. Hạ ưu tiên có thể làm tác vụ kéo dài. Đừng suy ra mức tiết kiệm pin từ nice.
+
+`cpu_raw_delta` là chênh lệch tổng hai bộ đếm thời gian CPU của tiến trình. `interrupt_delta` và `idle_delta` là chênh lệch hai bộ đếm đánh thức do hệ thống báo. Chỉ so sánh các mẫu cùng thời lượng trên cùng máy. Phép đo bỏ qua tiến trình đã thoát, thay PID, không có đường dẫn phù hợp hoặc không đọc được. Không quy đổi trực tiếp sang phần trăm pin. Đặt máy ở cùng vị trí, cùng sóng, tắt sạc và giữ các điều kiện khác tương đương. So sánh ít nhất ba cặp đêm xen kẽ bật và tắt riêng một tiến trình. Ghi % pin mỗi giờ, nhiệt độ, thông báo bị trễ và hoạt động bù sau khi mở màn hình. Nếu kết quả nhỏ hơn dao động giữa các đêm hoặc tính năng bị ảnh hưởng, để mục đó tắt.
 
 ## Cấu hình nâng cao
 
