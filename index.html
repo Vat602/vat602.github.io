@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Little12 SE 2 · Repo Sileo</title>
+  <title>vat_602 · Repo Sileo</title>
   <style>
     :root { color-scheme: light dark; --ink: #202824; --paper: #f5f6f2; --line: #b5beb6; --accent: #245d48; --on-accent: #fff; }
     @media (prefers-color-scheme: dark) {
@@ -12,9 +12,12 @@
     }
     * { box-sizing: border-box; }
     body { margin: 0; background: var(--paper); color: var(--ink); font: 1.05rem/1.55 "DM Sans", system-ui, sans-serif; }
-    main { max-width: 38rem; margin: 0 auto; padding: clamp(3rem, 16vh, 10rem) 1.5rem 3rem; }
+    main { max-width: 38rem; margin: 0 auto; padding: clamp(3rem, 7vh, 10rem) 1.5rem 3rem; }
     h1 { margin: 0; letter-spacing: -.055em; font-size: clamp(2.8rem, 10vw, 4.5rem); line-height: 1.1; }
     p { margin: 1.2rem 0; max-width: 35rem; }
+    h2 { margin: 1.5rem 0 .4rem; font-size: 1.35rem; }
+    small { font-size: .8rem; }
+    a { color: var(--accent); }
     .actions { margin: 1.7rem 0 2.2rem; }
     .button { display: inline-block; padding: .7rem 1.1rem; border-radius: .7rem; background: var(--accent); color: var(--on-accent); font-weight: 650; text-decoration: none; }
     [hidden] { display: none; }
@@ -26,7 +29,13 @@
 </head>
 <body>
   <main>
-    <h1>Little12 SE 2</h1>
+    <h1>vat_602</h1>
+    <p>Kho Sileo cho iPhone SE thế hệ 2 · iOS 18.6 · Dopamine rootless</p>
+    <h2>SE186BatSaver <small>1.1.0~beta1</small></h2>
+    <p>Đo hoạt động daemon, hạ ưu tiên tác vụ nền và hẹn giờ ngắt kết nối khi tắt màn hình. Mặc định tắt.</p>
+    <p><strong>Bản thử nghiệm, chưa thử trên máy thật.</strong> Ngắt mạng có thể làm lỡ thông báo. Nếu đang dùng 1.0.0, hãy mở sáng màn hình và kiểm tra kết nối trước khi nâng cấp.</p>
+    <p><a href="https://github.com/Vat602/vat602.github.io/blob/main/SE186BatSaver.md">Hướng dẫn đo và khôi phục</a></p>
+    <h2>Little12 SE 2</h2>
     <p>Dock iPhone, cử chỉ vuốt Home và đa nhiệm kiểu iPhone X cho iPhone SE thế hệ 2 chạy iOS 18.6 với Dopamine rootless.</p>
     <div class="actions"><a class="button" id="add-source" hidden>Thêm vào Sileo</a></div>
     <div class="source">
